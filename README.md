@@ -12,7 +12,7 @@ The [youtube-transcript](https://github.com/Kakulukian/youtube-transcript) npm p
 ## Install
 
 ```bash
-npm install github:retracn/youtube-transcript-cloud-js
+npm install youtube-transcript-cloud
 ```
 
 You need an Apify API token: create a [free Apify account](https://console.apify.com/sign-up), copy the token from [Settings → API & Integrations](https://console.apify.com/settings/integrations) and set `APIFY_TOKEN` (for example in your Vercel project's environment variables), or pass `{ apifyToken }`.
