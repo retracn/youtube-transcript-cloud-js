@@ -48,3 +48,21 @@ The same error classes are exported and thrown in the same situations: `YoutubeT
 `fetchTranscript()` calls [YouTube Transcript Scraper](https://apify.com/automationnation/youtube-transcript-scraper) through Apify's `run-sync-get-dataset-items` endpoint with your token. There's no other dependency. The same Actor also takes channel and playlist URLs, translations and plain-text output if you call it directly. For Python, see [youtube-transcript-cloud](https://github.com/retracn/youtube-transcript-cloud), the same idea for youtube-transcript-api.
 
 Disclosure: I maintain the Actor this package calls. MIT licensed. Not affiliated with YouTube or with youtube-transcript.
+
+## Related drop-ins
+
+Other free, open-source fixes for popular libraries that broke, all by the same author:
+
+| Fixes | Install |
+|---|---|
+| [pytrends without 429 errors](https://github.com/retracn/pytrends-cloud) | `pip install pytrends-apify` |
+| [youtube-transcript-api that works on servers](https://github.com/retracn/youtube-transcript-cloud) | `pip install youtube-transcript-apify` |
+| [googlesearch-python with results again](https://github.com/retracn/googlesearch-cloud) | `pip install googlesearch-cloud` |
+| [youtube-search-python without the httpx proxies error](https://github.com/retracn/youtube-search-cloud) | `pip install youtube-search-cloud` |
+| [JobSpy with Google Jobs working](https://github.com/retracn/jobspy-google) | `pip install jobspy-google` |
+| [fast-flights without Google blocks](https://github.com/retracn/fast-flights-cloud) | `pip install fast-flights-cloud` |
+| [google-trends-api with dailyTrends working](https://github.com/retracn/google-trends-api-cloud) | `npm install google-trends-api-cloud` |
+| [app-store-scraper reviews past 500](https://github.com/retracn/app-store-scraper-cloud) | `npm install app-store-scraper-cloud` |
+| [Amadeus flight search after the shutdown](https://github.com/retracn/amadeus-cloud) | `npm install amadeus-cloud` |
+
+Prefer one connection for AI agents? The [AutomationNation MCP server](https://github.com/retracn/automationnation-mcp) gives Claude, Cursor and ChatGPT the same data as tools.
